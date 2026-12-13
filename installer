@@ -203,7 +203,7 @@ sleep 2
 
 ########## ---------- Clone the Dotfiles! ---------- ##########
 
-dots_repo_url="https://github.com/dasharpest/dotfiles"
+dots_repo_url="https://github.com/dasharpest/old-dotfiles"
 dots_repo_dir="$HOME/ds-dotfiles"
 
 # Checks if the repository directory already exists and, if so, deletes it.
