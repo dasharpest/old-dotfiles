@@ -429,7 +429,7 @@ sleep 2
 
 printf "%s%sCloning the Repo and copying extra wallpapers...%s\n" "${BLD}" "${CBL}" "${CNC}"
 
-curl https://raw.githubusercontent.com/dasharpest/dotfiles-walls/main/get-walls -o "$HOME"/ds-get-walls
+curl https://raw.githubusercontent.com/dasharpest/old-dotfiles-walls/main/get-walls -o "$HOME"/ds-get-walls
 chmod +x ~/ds-get-walls
 sh ~/ds-get-walls
 sleep 2
